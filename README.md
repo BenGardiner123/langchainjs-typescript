@@ -5,13 +5,14 @@ Welcome to the Langchain JS Starter Template! This repository offers a profound 
 
 ## Embarking on the Journey
 
-Prepare thyself, for this odyssey requires Node.js version 18 or higher, serving as the compass for your expedition.
+Prepare thyself, for this odyssey requires Node.js version 24.2 or higher, serving as the compass for your expedition.
 
 1. Venture forth by cloning this repository, embracing the thrill of discovery.
 2. Enchant your environment with the necessary dependencies through the incantation `npm install`, unveiling the secrets that lie dormant.
 3. Craft the key to this sacred gateway: the `.env` file. Add thy OpenAI API key with utmost secrecy, inscribing something like `OPENAI_API_KEY=sk-982734...` upon its concealed parchment.
 4. Shape the code through the fires of TypeScript, invoking its power with the invocation `npm run build`. Witness the metamorphosis of your incantations into tangible creations.
-5. Unleash the magic within by commanding `npm run dev`, as your application breathes life, transcending the boundaries of mere mortal existence.
+5. Unleash the magic within by commanding `npm start` (or `npm run dev` to run the TypeScript directly, no build required), as your application breathes life, transcending the boundaries of mere mortal existence.
+6. Test the strength of your spells with `npm test`, and check your types with `npm run typecheck`. Neither calls OpenAI.
 
 ## Unleashing the Power
 
